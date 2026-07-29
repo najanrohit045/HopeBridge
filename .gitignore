@@ -1,0 +1,30 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Build folders
+out/
+target/
+build/
+
+# Ignore all Java files
+src/**/*.java
+
+# Allow only these Java files
+!src/model/NGO.java
+!src/main/App.java
+
+# Keep folders
+!src/
+!src/controller/
+!src/dao/
+!src/enums/
+!src/exception/
+!src/main/
+!src/model/
+!src/service/
+!src/session/
+!src/util/
+
+# Keep .gitkeep files
+!src/**/.gitkeep
